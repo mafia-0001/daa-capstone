@@ -1,0 +1,4 @@
+TestCase,Sorting,Knapsack,Dijkstra,TSP_NN,TSP_2Opt,Total
+"Small (10 parcels)",0.000014,0.000027,0.000005,0.000025,0.000059,0.000129
+"Medium (25 parcels)",0.000040,0.000079,0.000004,0.000062,0.000059,0.000243
+"Medium-Large (25 parcels, higher capacity)",0.000040,0.000116,0.000004,0.000024,0.000059,0.000243
